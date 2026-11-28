@@ -1,0 +1,20 @@
+﻿startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      blenderPath:
+        type: string
+        description: Optional path to the Blender executable
+      blenderAssetsDir:
+        type: string
+        description: Optional local cache directory for Poly Haven HDRIs
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['server.mjs'],
+      env: {
+        ...(config.blenderPath ? { BLENDER_PATH: config.blenderPath } : {}),
+        ...(config.blenderAssetsDir ? { BLENDER_ASSETS_DIR: config.blenderAssetsDir } : {})
+      }
+    })

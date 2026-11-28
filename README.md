@@ -1,4 +1,6 @@
-# Blender Studio MCP (`blender-studio-mcp`)
+﻿# Blender Studio MCP (`blender-studio-mcp`)
+
+[![blender-studio-mcp MCP server](https://glama.ai/mcp/servers/bostudioserv-alt/blender-studio-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bostudioserv-alt/blender-studio-mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Zero-dependency **Dual-Mode** Model Context Protocol (MCP) server connecting **Claude Code**, **Claude Desktop**, and any MCP client to **Blender 4.2+ / 5.x**.
 
