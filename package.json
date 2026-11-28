@@ -1,0 +1,35 @@
+{
+  "name": "blender-studio-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency dual-mode (Live GUI + Headless) Model Context Protocol (MCP) server for Blender 4.2+/5.x — studio scenes, 3D modeling, SVG-to-3D extrusion, PBR materials, Poly Haven HDRIs, and Cycles GPU rendering.",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "blender-studio-mcp": "./server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "blender",
+    "3d",
+    "claude",
+    "claude-code",
+    "claude-desktop",
+    "cycles",
+    "polyhaven",
+    "svg-to-3d"
+  ],
+  "author": "Abdu Helal",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bostudioserv-alt/blender-studio-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
